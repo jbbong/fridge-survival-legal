@@ -1,0 +1,513 @@
+{
+ "achievementDiamonds": 100,
+ "achievements": [
+  "kill1",
+  "kill2",
+  "kill3",
+  "dish1",
+  "dish2",
+  "dish3",
+  "run1",
+  "run2",
+  "run3",
+  "win1",
+  "win2",
+  "win3",
+  "boss1",
+  "boss2",
+  "end1",
+  "end2",
+  "legend1",
+  "legend2",
+  "hero1",
+  "hero2"
+ ],
+ "costOne": 100,
+ "costTen": 900,
+ "daily": {
+  "d_dishes": [
+   "dishes",
+   3,
+   40
+  ],
+  "d_kills": [
+   "kills",
+   2000,
+   40
+  ],
+  "d_runs": [
+   "runs",
+   2,
+   40
+  ]
+ },
+ "heroes": {
+  "bluecheese": 3,
+  "butter": 0,
+  "can": 0,
+  "carrot": 0,
+  "chili": 2,
+  "corn": 0,
+  "honey": 3,
+  "ice": 2,
+  "lemon": 2,
+  "milk": 0,
+  "pickle": 1,
+  "soda": 1,
+  "strawberry": 1,
+  "tuna": 2,
+  "water": 1
+ },
+ "magnetPowerCap": 0.4,
+ "magnets": {
+  "anchor": {
+   "grade": 1,
+   "power": 0.0
+  },
+  "bolt": {
+   "grade": 1,
+   "power": 0.0
+  },
+  "cactus": {
+   "grade": 1,
+   "power": 0.0
+  },
+  "camera": {
+   "grade": 1,
+   "power": 0.0
+  },
+  "clock": {
+   "grade": 2,
+   "power": 0.0
+  },
+  "crown": {
+   "grade": 1,
+   "power": 0.04
+  },
+  "dragon": {
+   "grade": 3,
+   "power": 0.1
+  },
+  "duck": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "horseshoe": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "key": {
+   "grade": 1,
+   "power": 0.0
+  },
+  "knife": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "lighthouse": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "moon": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "pan": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "phoenix": {
+   "grade": 3,
+   "power": 0.0
+  },
+  "shield": {
+   "grade": 2,
+   "power": 0.0
+  },
+  "ship": {
+   "grade": 0,
+   "power": 0.0
+  },
+  "sun": {
+   "grade": 0,
+   "power": 0.02
+  },
+  "volcano": {
+   "grade": 2,
+   "power": 0.0
+  },
+  "whale": {
+   "grade": 2,
+   "power": 0.06
+  }
+ },
+ "odds": [
+  600000,
+  300000,
+  85000,
+  15000
+ ],
+ "pityEpic": 10,
+ "pityLegend": 60,
+ "products": {
+  "dia1100": {
+   "bonus": 60,
+   "diamonds": 1100,
+   "price": "$7.99"
+  },
+  "dia11000": {
+   "bonus": 1500,
+   "diamonds": 11000,
+   "price": "$79.99"
+  },
+  "dia120": {
+   "diamonds": 120,
+   "price": "$0.99"
+  },
+  "dia3300": {
+   "bonus": 300,
+   "diamonds": 3300,
+   "price": "$22.99"
+  },
+  "dia550": {
+   "diamonds": 550,
+   "price": "$3.99"
+  },
+  "no_ads": {
+   "price": "$6.99"
+  },
+  "season": {
+   "price": "$4.99"
+  },
+  "starter": {
+   "coupons": 1500,
+   "diamonds": 300,
+   "price": "$1.99",
+   "skin": "ember"
+  }
+ },
+ "season": {
+  "free": [
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "hero_ticket": 1
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "coupons": 100
+   }
+  ],
+  "paid": [
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "skin": 1
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "diamonds": 100
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "shards": 15
+   },
+   {
+    "coupons": 200
+   },
+   {
+    "skin_fx": 1
+   }
+  ]
+ },
+ "seasonLength": 3628800,
+ "seasonStart": 1798761600,
+ "seasonXp": 100,
+ "shardsCost": [
+  50,
+  150,
+  500,
+  2000
+ ],
+ "shardsFrom": [
+  5,
+  15,
+  50,
+  200
+ ],
+ "spawned": [
+  90,
+  237,
+  444,
+  707,
+  1005,
+  1349,
+  1742,
+  2201,
+  2744,
+  3395
+ ],
+ "starCost": [
+  [
+   2,
+   4,
+   8,
+   16
+  ],
+  [
+   1,
+   2,
+   4,
+   6
+  ],
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   1,
+   1,
+   1,
+   1
+  ]
+ ],
+ "starPower": [
+  0.0,
+  0.1,
+  0.2,
+  0.35,
+  0.5
+ ],
+ "upgradePower": 0.6,
+ "weekly": {
+  "w_daily": [
+   "daily_runs",
+   3,
+   100
+  ],
+  "w_dishes": [
+   "dishes",
+   20,
+   100
+  ],
+  "w_wins": [
+   "wins",
+   3,
+   100
+  ]
+ }
+}
