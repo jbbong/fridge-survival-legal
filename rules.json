@@ -41,6 +41,7 @@
    40
   ]
  },
+ "dailyStages": 4,
  "heroes": {
   "bluecheese": 3,
   "butter": 0,
@@ -459,6 +460,7 @@
   2744,
   3395
  ],
+ "stages": 6,
  "starCost": [
   [
    2,
