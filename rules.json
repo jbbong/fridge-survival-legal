@@ -1,26 +1,52 @@
 {
- "achievementDiamonds": 100,
- "achievements": [
-  "kill1",
-  "kill2",
-  "kill3",
-  "dish1",
-  "dish2",
-  "dish3",
-  "run1",
-  "run2",
-  "run3",
-  "win1",
-  "win2",
-  "win3",
-  "boss1",
-  "boss2",
-  "end1",
-  "end2",
-  "legend1",
-  "legend2",
-  "hero1",
-  "hero2"
+ "achievements": {
+  "all_max": 300,
+  "boss1": 50,
+  "boss2": 50,
+  "clean": 50,
+  "dish1": 50,
+  "dish2": 50,
+  "dish3": 50,
+  "end1": 50,
+  "end2": 50,
+  "healthy": 50,
+  "hero1": 50,
+  "hero2": 50,
+  "kill1": 50,
+  "kill2": 50,
+  "kill3": 50,
+  "legend1": 50,
+  "legend2": 50,
+  "recipes": 50,
+  "run1": 50,
+  "run2": 50,
+  "run3": 50,
+  "win1": 50,
+  "win2": 50,
+  "win3": 50
+ },
+ "attendance": [
+  {
+   "coupons": 100
+  },
+  {
+   "coupons": 100
+  },
+  {
+   "coupons": 150
+  },
+  {
+   "coupons": 150
+  },
+  {
+   "coupons": 200
+  },
+  {
+   "coupons": 200
+  },
+  {
+   "diamonds": 50
+  }
  ],
  "costOne": 100,
  "costTen": 900,
@@ -42,6 +68,8 @@
   ]
  },
  "dailyStages": 4,
+ "dailyTicketDays": 3,
+ "difficulties": 10,
  "heroes": {
   "bluecheese": 3,
   "butter": 0,
@@ -187,6 +215,72 @@
    "skin": "ember"
   }
  },
+ "repeats": {
+  "boss": [
+   "bosses",
+   10,
+   {
+    "diamonds": 5
+   },
+   3
+  ],
+  "dish": [
+   "dishes",
+   20,
+   {
+    "coupons": 50
+   },
+   3
+  ],
+  "elite": [
+   "elites",
+   500,
+   {
+    "coupons": 100
+   },
+   3
+  ],
+  "fridge": [
+   "daily_runs",
+   5,
+   {
+    "diamonds": 10
+   },
+   1
+  ],
+  "kill": [
+   "kills",
+   10000,
+   {
+    "diamonds": 5
+   },
+   3
+  ],
+  "legend": [
+   "legend_cards",
+   20,
+   {
+    "coupons": 100
+   },
+   3
+  ],
+  "level": [
+   "levels",
+   500,
+   {
+    "coupons": 100
+   },
+   3
+  ],
+  "win": [
+   "wins",
+   10,
+   {
+    "diamonds": 20
+   },
+   2
+  ]
+ },
  "season": {
   "free": [
    {
@@ -202,7 +296,37 @@
     "shards": 30
    },
    {
-    "hero_ticket": 1
+    "coupons": 100
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
+   },
+   {
+    "shards": 30
+   },
+   {
+    "coupons": 100
    },
    {
     "coupons": 100
@@ -232,7 +356,7 @@
     "shards": 30
    },
    {
-    "hero_ticket": 1
+    "coupons": 100
    },
    {
     "coupons": 100
@@ -247,37 +371,7 @@
     "shards": 30
    },
    {
-    "hero_ticket": 1
-   },
-   {
     "coupons": 100
-   },
-   {
-    "shards": 30
-   },
-   {
-    "coupons": 100
-   },
-   {
-    "shards": 30
-   },
-   {
-    "hero_ticket": 1
-   },
-   {
-    "coupons": 100
-   },
-   {
-    "shards": 30
-   },
-   {
-    "coupons": 100
-   },
-   {
-    "shards": 30
-   },
-   {
-    "hero_ticket": 1
    },
    {
     "coupons": 100
@@ -292,7 +386,7 @@
     "coupons": 100
    },
    {
-    "hero_ticket": 1
+    "coupons": 100
    },
    {
     "coupons": 100
